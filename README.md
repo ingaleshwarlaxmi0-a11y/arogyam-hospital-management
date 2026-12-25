@@ -13,7 +13,7 @@ npm install
 cp .env.example .env
 npm run dev
 ```
-Open `http://localhost:3000`.
+Open `https://arogyam-care.ai.studio`.
 
 ## First-Time Setup
 - Database starts clean with **zero pre-seeded records**.
