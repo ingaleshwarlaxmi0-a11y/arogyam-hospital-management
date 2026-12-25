@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0D1F3C;
+  --color-navy-soft: #1B3358;
+  --color-teal: #0B7A75;
+  --color-teal-hover: #08615D;
+  --color-mint: #22B59B;
+  --color-mint-soft: #CFF0E8;
+  --color-mint-pale: #EDF8F5;
+  --color-canvas: #F7FAFA;
+  --color-surface: #FFFFFF;
+  --color-border-hairline: #DCE7E5;
+  --color-muted: #516278;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-body: "DM Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-navy);
+    background-color: var(--color-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--color-teal);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes splashProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-splash-progress {
+  transform-origin: left center;
+  animation: splashProgress 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-splash-progress,
+  .animate-fade-up {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}

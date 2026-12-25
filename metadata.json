@@ -1,0 +1,6 @@
+{
+  "name": "AROGYAM — Integrated Government Hospital Management System",
+  "description": "Enterprise healthcare management platform featuring patient KYC verification, real-time doctor availability, FEFO batch-wise medicine inventory and expiry alerts, digital tokens, and role-based dashboards with Kannada/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
